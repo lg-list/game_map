@@ -1,6 +1,6 @@
 # Internal Link Report
 
-Generated: 2026-11-23
+Generated: 2026-11-30
 
 Reviewed sitemap URLs: 230
 
