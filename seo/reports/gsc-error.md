@@ -1,6 +1,6 @@
 # Google Search Console Fetch Error
 
-Generated: 2026-12-07T09:18:49.373426+00:00
+Generated: 2026-12-14T15:08:25.477400+00:00
 
 Error: Missing GSC_SERVICE_ACCOUNT_JSON
 
